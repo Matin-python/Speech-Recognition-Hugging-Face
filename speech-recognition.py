@@ -13,3 +13,13 @@ def transcribe(audio):
         generate_kwargs={"language": "persian"}
     )
     return result["text"]
+
+
+demo = gr.Interface(
+    fn=transcribe,
+    inputs=gr.Audio(sources="microphone", type="filepath"),
+    outputs="text",
+    title="Persian Speech Recognition"
+)
+
+demo.launch()
