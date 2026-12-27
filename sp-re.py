@@ -38,3 +38,17 @@ sample_rate = target_sample_rate
 
 print("Processed sample rate:", sample_rate)
 print("Processed shape:", audio.shape)
+
+# --------------------------------------------------
+# 4. Load Whisper
+# --------------------------------------------------
+
+print("\nLoading Whisper Small...")
+
+pipe = pipeline(
+    "automatic-speech-recognition",
+    model="openai/whisper-small",
+    device="cpu"
+)
+
+print("Model loaded successfully!")
