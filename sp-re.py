@@ -52,3 +52,24 @@ pipe = pipeline(
 )
 
 print("Model loaded successfully!")
+
+# --------------------------------------------------
+# 5. Transcribe
+# --------------------------------------------------
+
+result = pipe(
+    {
+        "raw": audio.astype("float32"),
+        "sampling_rate": 16000
+    },
+    generate_kwargs={
+        "language": "fa",
+        "task": "transcribe",
+        "num_beams": 5,
+        "temperature": 0.0
+    }
+)
+
+print("\nTranscription:")
+print(result["text"])
+
