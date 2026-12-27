@@ -4,6 +4,10 @@ A Python speech recognition project that converts spoken ... language from an au
 
 ## Requirements
 
+
+## Future improvements
+
+
 ## contribution
 
 text me if you have any question 
