@@ -1,7 +1,6 @@
 # Speech Recognition using Hugging Face
 
-A Python speech recognition project that converts spoken ... language from an audio file into text using the SpeechRecognition library and Google's Speech Recognition service.
-
+A local speech recognition project built with **Python**, **Hugging Face Transformers**, and **OpenAI Whisper**. The project uses Whisper Small to convert speech into text and aims to support Persian speech transcription.
 
 ## Features
 
