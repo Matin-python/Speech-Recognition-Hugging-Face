@@ -69,6 +69,27 @@ The project initially uses CPU inference.
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 ```
 
+### 4. Install the remaining dependencies
+
+```bash
+pip install transformers gradio accelerate soundfile librosa
+```
+
+### 5. Install FFmpeg
+
+FFmpeg is required for certain audio-loading operations.
+
+On Windows, you can install it using:
+
+```powershell
+winget install --id Gyan.FFmpeg -e
+```
+
+Restart your terminal after installation and verify it:
+
+```bash
+ffmpeg -version
+```
 
 
 
