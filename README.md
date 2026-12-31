@@ -2,6 +2,7 @@
 
 A local speech recognition project built with **Python**, **Hugging Face Transformers**, and **OpenAI Whisper**. The project uses Whisper Small to convert speech into text and aims to support Persian speech transcription.
 
+
 ## Features
 
 - Speech-to-text transcription using Whisper Small.
@@ -11,6 +12,20 @@ A local speech recognition project built with **Python**, **Hugging Face Transfo
 - Beam search decoding to explore alternative transcription candidates.
 - Command-line testing of audio recordings.
 - Gradio interface for interacting with the speech recognition system.
+
+
+## Technologies Used
+
+- **Python 3.12.10**
+- **PyTorch**
+- **Hugging Face Transformers**
+- **OpenAI Whisper Small**
+- **Gradio**
+- **Librosa**
+- **SoundFile**
+- **FFmpeg**
+
+
 
 
 ## Requirements
