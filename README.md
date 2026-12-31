@@ -40,6 +40,36 @@ Persian-Speech-Recognition/
 ```
 
 
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Matin-python/Persian-Speech-Recognition.git
+cd Persian-Speech-Recognition
+```
+
+### 2. Create a virtual environment
+
+```bash
+py -3.12 -m venv .venv
+```
+
+Activate it on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 3. Install PyTorch
+
+The project initially uses CPU inference.
+
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+```
+
+
 
 
 
