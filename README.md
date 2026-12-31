@@ -26,6 +26,21 @@ A local speech recognition project built with **Python**, **Hugging Face Transfo
 - **FFmpeg**
 
 
+## Project Structure
+
+```text
+Persian-Speech-Recognition/
+│
+├── .venv/
+│
+├── test_whisper.py
+├── sample.wav
+├── requirements.txt
+└── README.md
+```
+
+
+
 
 
 ## Requirements
