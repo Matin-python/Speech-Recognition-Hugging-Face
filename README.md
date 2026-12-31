@@ -119,6 +119,25 @@ Reference sentence:
 The script returns the recognized text.
 
 
+## Model Information
+
+This project uses:
+
+**[OpenAI Whisper Small](https://huggingface.co/openai/whisper-small)**
+
+Whisper is a multilingual automatic speech recognition model capable of transcribing speech in multiple languages.
+
+| Property | Description |
+|---|---|
+| Model | Whisper Small |
+| Parameters | Approximately 244 million |
+| Task | Automatic Speech Recognition |
+| Framework | PyTorch |
+| Model Library | Hugging Face Transformers |
+| Initial Execution | CPU |
+
+The model is downloaded from Hugging Face and runs locally on the computer.
+
 
 
 
