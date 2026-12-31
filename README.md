@@ -92,6 +92,35 @@ ffmpeg -version
 ```
 
 
+## Usage
+
+### 1. Prepare an audio file
+
+Place your audio recording in the project directory and name it `sample.wav`.
+
+The initial tests use WAV recordings containing Persian speech.
+
+### 2. Run the transcription script
+
+```bash
+python test_whisper.py
+```
+
+The first execution downloads the Whisper Small model from Hugging Face. Subsequent executions can use the locally cached model.
+
+### 3. Transcription example
+
+Reference sentence:
+
+```text
+سلام یک دو سه تست میکنیم ببینیم فارسی متوجه میشه یا نه
+```
+
+The script returns the recognized text.
+
+
+
+
 
 
 ## Requirements
